@@ -21,7 +21,7 @@ class Product {
 
     public function getSummary(): string
     {
-        return sprintf("%s %s - GHS %.2f", $this->name, $this->getSku(), $this->getPrice());
+        return sprintf("%s (%s) - GHS %.2f", $this->name, $this->getSku(), $this->getPrice());
     }
 
     public function applyDiscount(float $percent): float 
