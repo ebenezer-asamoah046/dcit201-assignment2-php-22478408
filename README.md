@@ -16,11 +16,7 @@ Question 2: Inheritance
 php index.php
 
 
-=======
-Question 1:
-php index.php
 
->>>>>>> 1734955 (Complete question 2)
 
 # Output of each question
 Question 1:
