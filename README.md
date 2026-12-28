@@ -12,15 +12,19 @@ AI was used to explain the concept that I did not get it and also to understand 
 
 # How to run each question
 Question 1: Encapsulation
+cd q1-encapsulation
 php index.php
 
 Question 2: Inheritance
+cd q2-inheritance
 php index.php
 
 Question 3: Polymorphism
+cd q3-polymorphism
 php index.php
 
 Question 4: Abstraction
+cd q4-abstraction
 php index.php
 
 # Output of each question
@@ -108,7 +112,7 @@ A readonly property cannot be reassigned.
 Why $studentId is public;
 It allows external code to read the student's ID, but prevents reassignment after initialization.
 
-Why $score is private readonly?
+Why $score is private?
 It prevents external code from directly modifying scores. Instead, scores must be added through addScore(), which performs validation.
 
 
