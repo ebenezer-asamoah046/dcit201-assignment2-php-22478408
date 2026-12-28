@@ -7,6 +7,8 @@ Student ID: 22478408
 Public Link Repository: 
 
 
+# AI assistance was used
+AI was used to explain the concept that I did not get it and also to understand why certain works in the program.
 
 # How to run each question
 Question 1: Encapsulation
@@ -18,8 +20,8 @@ php index.php
 Question 3: Polymorphism
 php index.php
 
-
-
+Question 4: Abstraction
+php index.php
 
 # Output of each question
 Question 1:
@@ -68,6 +70,33 @@ Amount: GHS 200.00 | Payment name: Bank Transfer (Republic Bank) | Fee: GHS 3.50
 Total Fees: GHS 10.50
 Error: Invalid phone number
 
+Question 4: Abstraction
+Output:
+===== CSV REPORT =====
+Name,Mathematics,Programming
+Ebenezer,85,90
+Selorm,78,88
+Dora,92,95
+Total Records: 3
+Generated on 2026-12-28
+
+===== MARKDOWN REPORT =====
+# Student Scores
+
+| Name | Mathematics | Programming |
+| --- | --- | --- |
+| Ebenezer | 85 | 90 |
+| Selorm | 78 | 88 |
+| Dora | 92 | 95 |
+Total Records: 3
+Generated on 2026-12-28
+
+CSV saved to: output/student_scores.csv
+Markdown saved to: output/student_scores.md
+
+===== ABSTRACT CLASS TEST =====
+Error: Cannot instantiate abstract class ReportExporter
+
 
 
 Question 1: Encapsulation
@@ -94,3 +123,11 @@ Question 3: Polymorphism
 checkout() gives different results because each payment class has its own fee calculation.
 To add a Gift Voucher, I would create a new class implementing PaymentMethod. I would not need to change the existing checkout() function.
 
+Question 4: Abstraction
+Why is export() final while formatHeader() and formatRow() are abstract?
+export() ensures all exporters follow the same process, while the abstract methods allow each exporter to format data differently.
+
+Comparison between interface, abstract class and trait.
+Interface: Defines methods a class must implement.
+Abstract class: Provides shared properties and methods.
+Trait: Allows methods to be reused in different classes.
