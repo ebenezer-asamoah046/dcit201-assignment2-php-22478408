@@ -53,12 +53,12 @@ Question 2:
 Output:
 bool(true)
 bool(false)
-Jasmine Rice 5kg FD-001 - GHS 120.00 Expiry: 2026-12-20
-Milo 500g FD-002 - GHS 85.00 Expiry: 2027-06-15
-Bluetooth Speaker EL-001 - GHS 85.00 Warranty: 12 months
-Samsung Galaxy S24 EL-002 - GHS 5000.00 Warranty: 24 months Storage: 256 GB
+Jasmine Rice 5kg (FD-001) - GHS 120.00 Expiry: 2026-12-20
+Milo 500g (FD-002) - GHS 85.00 Expiry: 2027-06-15
+Bluetooth Speaker (EL-001) - GHS 85.00 Warranty: 12 months
+Samsung Galaxy S24 (EL-002) - GHS 5000.00 Warranty: 24 months Storage: 256 GB
 Discounted Price: GHS 4500
-Samsung Galaxy S24 EL-002 - GHS 4500.00 Warranty: 24 months Storage: 256 GB
+Samsung Galaxy S24 (EL-002) - GHS 4500.00 Warranty: 24 months Storage: 256 GB
 Is SmartPhone? bool(true)
 Is ElectronicItem? bool(true)
 Is Product? bool(true)
@@ -112,7 +112,7 @@ A readonly property cannot be reassigned.
 Why $studentId is public;
 It allows external code to read the student's ID, but prevents reassignment after initialization.
 
-Why $score is private?
+Why $scores is private?
 It prevents external code from directly modifying scores. Instead, scores must be added through addScore(), which performs validation.
 
 
