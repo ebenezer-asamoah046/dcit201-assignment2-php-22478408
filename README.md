@@ -4,7 +4,7 @@ Name: Asamoah Ebenezer Adjei
 
 Student ID: 22478408
 
-Public Link Repository: 
+Public Link Repository: https://github.com/ebenezer-asamoah046/dcit201-assignment2-php-22478408
 
 
 # AI assistance was used
