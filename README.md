@@ -8,8 +8,12 @@ Public Link Repository:
 
 
 # How to run each question
-Question 1:
+Question 1: Encapsulation
 php index.php
+
+Question 2: Inheritance
+php index.php
+
 
 
 # Output of each question
@@ -33,8 +37,23 @@ Error: Empty name field
 Error: Cannot access private property StudentRecord::$scores
 Error: Cannot modify readonly property StudentRecord::$studentId
 
+Question 2:
+bool(true)
+bool(false)
+Jasmine Rice 5kg FD-001 - GHS 120.00 Expiry: 2026-12-20
+Milo 500g FD-002 - GHS 85.00 Expiry: 2027-06-15
+Bluetooth Speaker EL-001 - GHS 85.00 Warranty: 12 months
+Samsung Galaxy S24 EL-002 - GHS 5000.00 Warranty: 24 months Storage: 256 GB
+Discounted Price: GHS 4500
+Samsung Galaxy S24 EL-002 - GHS 4500.00 Warranty: 24 months Storage: 256 GB
+Is SmartPhone? bool(true)
+Is ElectronicItem? bool(true)
+Is Product? bool(true)
+Invalid percent
+Immediate Parent Class: ElectronicItem
 
-Question 1: Inheritance
+
+Question 1: Encapsulation
 Difference between private and readonly
 A private property can only be accessed directly from within the class that declares it. Subclasses cannot directly access it either.
 A readonly property cannot be reassigned.
@@ -44,3 +63,10 @@ It allows external code to read the student's ID, but prevents reassignment afte
 
 Why $score is private readonly?
 It prevents external code from directly modifying scores. Instead, scores must be added through addScore(), which performs validation.
+
+Question 2: Inheritance
+Why can SmartPhone access $this->name but not $this->sku?
+SmartPhone can access $this->name because it is declared protected in Product, allowing subclasses to access it. However, $sku is declared private, so only Product can access it directly. Subclasses can retrieve it through the public getSku() method.
+
+Fatal error: Cannot override final method Product::getSku() 
+This happens because getSku() is declared final in Product, preventing subclasses such as FoodItem from overriding it.
