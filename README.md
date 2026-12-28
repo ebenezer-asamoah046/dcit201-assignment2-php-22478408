@@ -1,6 +1,8 @@
 # dcit201-assignment2-php-22478408
 Name: Asamoah Ebenezer Adjei
+
 Student ID: 22478408
+
 Public Link Repository: 
 
 
@@ -33,6 +35,7 @@ Error: Cannot modify readonly property StudentRecord::$studentId
 
 
 Question 1: Inheritance
+Difference between private and readonly
 A private property can only be accessed directly from within the class that declares it. Subclasses cannot directly access it either.
 A readonly property cannot be reassigned.
 
