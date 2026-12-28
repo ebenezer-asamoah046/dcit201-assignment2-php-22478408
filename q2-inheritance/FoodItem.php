@@ -23,8 +23,5 @@ class FoodItem extends Product {
         return sprintf("%s Expiry: %s", parent::getSummary(), $this->expiryDate);
     }
 
-    public function getSku(): string
-{
-    return $this->sku;
-}
+
 }
