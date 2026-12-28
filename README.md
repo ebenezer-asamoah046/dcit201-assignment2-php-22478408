@@ -127,7 +127,7 @@ Question 4: Abstraction
 Why is export() final while formatHeader() and formatRow() are abstract?
 export() ensures all exporters follow the same process, while the abstract methods allow each exporter to format data differently.
 
-2. Comparison between interface, abstract class and trait.
+Comparison between interface, abstract class and trait.
 Interface: Defines methods a class must implement.
 Abstract class: Provides shared properties and methods.
 Trait: Allows methods to be reused in different classes.
