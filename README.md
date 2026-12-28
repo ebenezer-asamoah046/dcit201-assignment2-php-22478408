@@ -15,6 +15,9 @@ php index.php
 Question 2: Inheritance
 php index.php
 
+Question 3: Polymorphism
+php index.php
+
 
 
 
@@ -56,6 +59,15 @@ Is Product? bool(true)
 Invalid percent
 Immediate Parent Class: ElectronicItem
 
+Question 3:
+Output:
+Amount: GHS 200.00 | Payment name: Mobile Money (MTN) | Fee: GHS 2.00 | Total: GHS 202.00
+Amount: GHS 200.00 | Payment name: Card Payment(****7373) | Fee: GHS 5.00 | Total: GHS 205.00
+Amount: GHS 200.00 | Payment name: Cash Payment | Fee: GHS 0.00 | Total: GHS 200.00
+Amount: GHS 200.00 | Payment name: Bank Transfer (Republic Bank) | Fee: GHS 3.50 | Total: GHS 203.50
+Total Fees: GHS 10.50
+Error: Invalid phone number
+
 
 
 Question 1: Encapsulation
@@ -77,4 +89,8 @@ SmartPhone can access $this->name because it is declared protected in Product, a
 
 Fatal error: Cannot override final method Product::getSku() 
 This happens because getSku() is declared final in Product, preventing subclasses such as FoodItem from overriding it.
+
+Question 3: Polymorphism
+checkout() gives different results because each payment class has its own fee calculation.
+To add a Gift Voucher, I would create a new class implementing PaymentMethod. I would not need to change the existing checkout() function.
 
