@@ -4,7 +4,7 @@ Name: Asamoah Ebenezer Adjei
 
 Student ID: 22478408
 
-Public Link Repository: 
+Public Link Repository: https://github.com/ebenezer-asamoah046/dcit201-assignment2-php-22478408
 
 
 # AI assistance was used
@@ -12,15 +12,19 @@ AI was used to explain the concept that I did not get it and also to understand 
 
 # How to run each question
 Question 1: Encapsulation
+cd q1-encapsulation
 php index.php
 
 Question 2: Inheritance
+cd q2-inheritance
 php index.php
 
 Question 3: Polymorphism
+cd q3-polymorphism
 php index.php
 
 Question 4: Abstraction
+cd q4-abstraction
 php index.php
 
 # Output of each question
@@ -49,12 +53,12 @@ Question 2:
 Output:
 bool(true)
 bool(false)
-Jasmine Rice 5kg FD-001 - GHS 120.00 Expiry: 2026-12-20
-Milo 500g FD-002 - GHS 85.00 Expiry: 2027-06-15
-Bluetooth Speaker EL-001 - GHS 85.00 Warranty: 12 months
-Samsung Galaxy S24 EL-002 - GHS 5000.00 Warranty: 24 months Storage: 256 GB
+Jasmine Rice 5kg (FD-001) - GHS 120.00 Expiry: 2026-12-20
+Milo 500g (FD-002) - GHS 85.00 Expiry: 2027-06-15
+Bluetooth Speaker (EL-001) - GHS 85.00 Warranty: 12 months
+Samsung Galaxy S24 (EL-002) - GHS 5000.00 Warranty: 24 months Storage: 256 GB
 Discounted Price: GHS 4500
-Samsung Galaxy S24 EL-002 - GHS 4500.00 Warranty: 24 months Storage: 256 GB
+Samsung Galaxy S24 (EL-002) - GHS 4500.00 Warranty: 24 months Storage: 256 GB
 Is SmartPhone? bool(true)
 Is ElectronicItem? bool(true)
 Is Product? bool(true)
@@ -108,7 +112,7 @@ A readonly property cannot be reassigned.
 Why $studentId is public;
 It allows external code to read the student's ID, but prevents reassignment after initialization.
 
-Why $score is private readonly?
+Why $scores is private?
 It prevents external code from directly modifying scores. Instead, scores must be added through addScore(), which performs validation.
 
 
